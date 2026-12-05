@@ -1,0 +1,29 @@
+{
+  "btc": {
+    "change_24h_pct": -15.52,
+    "price_usd": 44333
+  },
+  "captured_at_utc": "2026-12-05T03:35:00Z",
+  "eth": {
+    "change_24h_pct": -12.92,
+    "price_usd": 1391.54
+  },
+  "sol": {
+    "change_24h_pct": -17.59,
+    "closes_7d_usd": [
+      70.46,
+      71.32,
+      72.48,
+      72.41,
+      70.46,
+      68.79,
+      57.54
+    ],
+    "flush_low_time_utc": "2026-12-05T02:00:00Z",
+    "flush_low_usd": 55.03,
+    "price_usd": 56.73,
+    "prior_daily_close_usd": 68.79
+  },
+  "source": "CoinGecko public API (no key), fetched at build time",
+  "target_day": "2026-12-06"
+}
